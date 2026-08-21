@@ -1,0 +1,224 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Registered member profile on Tsiame Community Network",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "fullName": { "type": "string" },
+        "email": { "type": "string" },
+        "phoneNumber": { "type": "string" },
+        "username": { "type": "string" },
+        "bio": { "type": "string" },
+        "clanOrTown": { "type": "string" },
+        "location": { "type": "string" },
+        "avatarUrl": { "type": "string" },
+        "coverUrl": { "type": "string" },
+        "role": { "type": "string", "enum": ["member", "moderator", "admin"] },
+        "isSuspended": { "type": "boolean" },
+        "isVerified": { "type": "boolean" },
+        "followersCount": { "type": "number" },
+        "followingCount": { "type": "number" },
+        "friendsCount": { "type": "number" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["uid", "fullName", "email", "role"]
+    },
+    "Post": {
+      "title": "Post",
+      "description": "Feed post with text, media, reactions and privacy",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "authorAvatar": { "type": "string" },
+        "authorUsername": { "type": "string" },
+        "content": { "type": "string" },
+        "privacy": { "type": "string", "enum": ["public", "community", "followers", "only_me"] },
+        "likesCount": { "type": "number" },
+        "reactions": { "type": "object" },
+        "commentsCount": { "type": "number" },
+        "sharesCount": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "authorId", "authorName", "content", "privacy", "createdAt"]
+    },
+    "PostReaction": {
+      "title": "PostReaction",
+      "description": "Cultural reaction given to a community post (Durbar cheer, Unity heart, Ayekoo, Yayra blessing, Agbadza drum, Wisdom, etc.)",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "userName": { "type": "string" },
+        "userAvatar": { "type": "string" },
+        "type": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["userId", "userName", "type", "createdAt"]
+    },
+    "Comment": {
+      "title": "Comment",
+      "description": "Post comment or audio voice reply",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "postId": { "type": "string" },
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "content": { "type": "string" },
+        "audioUrl": { "type": "string" },
+        "audioDuration": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "postId", "authorId", "authorName", "content", "createdAt"]
+    },
+    "Group": {
+      "title": "Group",
+      "description": "Community association or interest group",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "creatorId": { "type": "string" },
+        "membersCount": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "name", "creatorId", "createdAt"]
+    },
+    "Event": {
+      "title": "Event",
+      "description": "Community celebration, town hall, or meeting",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "location": { "type": "string" },
+        "startDate": { "type": "string" },
+        "organizerId": { "type": "string" },
+        "attendeesCount": { "type": "number" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "title", "startDate", "organizerId", "createdAt"]
+    },
+    "Announcement": {
+      "title": "Announcement",
+      "description": "Official community broadcast from leaders/administrators",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "priority": { "type": "string", "enum": ["urgent", "important", "general"] },
+        "authorId": { "type": "string" },
+        "authorName": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "title", "content", "authorId", "authorName", "createdAt"]
+    },
+    "Conversation": {
+      "title": "Conversation",
+      "description": "Direct or group message thread",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "participantIds": { "type": "array" },
+        "lastMessage": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "participantIds", "updatedAt"]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "User notification alert",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "recipientId": { "type": "string" },
+        "type": { "type": "string" },
+        "message": { "type": "string" },
+        "isRead": { "type": "boolean" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["id", "recipientId", "type", "message", "isRead", "createdAt"]
+    },
+    "CulturalLandmark": {
+      "title": "CulturalLandmark",
+      "description": "Historical landmarks, clan houses, sacred groves and cultural sites in Tsiame",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "eweName": { "type": "string" },
+        "category": { "type": "string", "enum": ["clan_house", "sacred_grove", "durbar_ground", "historical_landmark", "cultural_craft"] },
+        "description": { "type": "string" },
+        "eweDescription": { "type": "string" },
+        "historicalSignificance": { "type": "string" },
+        "clanCustodians": { "type": "string" },
+        "latitude": { "type": "number" },
+        "longitude": { "type": "number" },
+        "mapX": { "type": "number" },
+        "mapY": { "type": "number" },
+        "images": { "type": "array", "items": { "type": "string" } },
+        "audioNarrative": { "type": "object" },
+        "protocols": { "type": "array", "items": { "type": "string" } },
+        "bestVisitingTime": { "type": "string" },
+        "historicalEra": { "type": "string" },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "checkInsCount": { "type": "number" },
+        "verifiedByCouncil": { "type": "boolean" },
+        "creatorId": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "updatedAt": { "type": "string" }
+      },
+      "required": ["id", "name", "category", "description", "latitude", "longitude"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "UserProfile",
+      "description": "User account and profile data"
+    },
+    "/culturalLandmarks/{landmarkId}": {
+      "schema": "CulturalLandmark",
+      "description": "Historical landmarks and cultural map sites in Tsiame"
+    },
+    "/posts/{postId}": {
+      "schema": "Post",
+      "description": "Community posts feed"
+    },
+    "/posts/{postId}/reactions/{reactionId}": {
+      "schema": "PostReaction",
+      "description": "Cultural reactions given by members to posts"
+    },
+    "/posts/{postId}/comments/{commentId}": {
+      "schema": "Comment",
+      "description": "Comments on community posts"
+    },
+    "/groups/{groupId}": {
+      "schema": "Group",
+      "description": "Community interest groups"
+    },
+    "/events/{eventId}": {
+      "schema": "Event",
+      "description": "Community gatherings and festivals"
+    },
+    "/announcements/{announcementId}": {
+      "schema": "Announcement",
+      "description": "Official community bulletins"
+    },
+    "/conversations/{conversationId}": {
+      "schema": "Conversation",
+      "description": "Direct messaging threads"
+    },
+    "/notifications/{notificationId}": {
+      "schema": "Notification",
+      "description": "Personal notifications"
+    }
+  }
+}

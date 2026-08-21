@@ -1,0 +1,57 @@
+{
+  "short_name": "Tsiame.net",
+  "name": "Tsiame Community Network (TCN)",
+  "description": "The official digital town square and community application connecting Tsiame, Volta Region (Ghana) and diaspora families worldwide.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512 192x192 64x64 32x32",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0f172a",
+  "theme_color": "#d97706",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "categories": [
+    "social",
+    "community",
+    "news",
+    "lifestyle"
+  ],
+  "lang": "en",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Community Feed",
+      "short_name": "Feed",
+      "description": "View real-time updates from Tsiame citizens and clans",
+      "url": "/?tab=feed",
+      "icons": [{ "src": "/icon.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Council Bulletins",
+      "short_name": "Bulletins",
+      "description": "Read official Traditional Council decrees and announcements",
+      "url": "/?tab=announcements",
+      "icons": [{ "src": "/icon.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Upcoming Events",
+      "short_name": "Events",
+      "description": "Explore upcoming durbars, funerals, and festivals in Tsiame",
+      "url": "/?tab=events",
+      "icons": [{ "src": "/icon.svg", "sizes": "192x192" }]
+    },
+    {
+      "name": "Groups & Clans",
+      "short_name": "Clans",
+      "description": "Discover Tsiame division unions and lineage groups",
+      "url": "/?tab=groups",
+      "icons": [{ "src": "/icon.svg", "sizes": "192x192" }]
+    }
+  ]
+}

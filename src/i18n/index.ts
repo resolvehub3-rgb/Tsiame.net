@@ -1,0 +1,371 @@
+import i18n from 'i18next';
+import { initReactI18next } from 'react-i18next';
+
+export const resources = {
+  en: {
+    translation: {
+      common: {
+        appName: 'Tsiame.net',
+        tagline: 'Tsiame Community Network',
+        welcome: 'Welcome',
+        welcomeSubtitle: 'The official live digital square for the sons, daughters, and friends of Tsiame.',
+        akpeGreeting: 'Akpe Na Mi • Welcome',
+        save: 'Save',
+        saving: 'Saving...',
+        saved: 'Saved successfully!',
+        cancel: 'Cancel',
+        close: 'Close',
+        delete: 'Delete',
+        edit: 'Edit',
+        search: 'Search...',
+        loading: 'Loading...',
+        all: 'All',
+        online: 'Online',
+        offline: 'Offline',
+        post: 'Post',
+        send: 'Send',
+        share: 'Share',
+        reply: 'Reply',
+        comment: 'Comment',
+        comments: 'Comments',
+        reactions: 'Reactions',
+        seeMore: 'See more',
+        seeLess: 'See less',
+        create: 'Create',
+        explore: 'Explore',
+        join: 'Join',
+        leave: 'Leave',
+        joined: 'Joined',
+        rsvp: 'RSVP',
+        going: 'Going',
+        interested: 'Interested',
+        notGoing: 'Not Going',
+        location: 'Location',
+        date: 'Date',
+        time: 'Time',
+        members: 'members',
+        attendees: 'attendees',
+        report: 'Report',
+        admin: 'Admin Panel',
+        settings: 'Settings',
+        logout: 'Log Out',
+        login: 'Sign In',
+        register: 'Join Community',
+        theme: 'Theme Mode',
+        light: 'Light',
+        dark: 'Dark',
+        language: 'Language',
+        languageEwe: 'Èʋegbe (Ewe)',
+        languageEnglish: 'English'
+      },
+      nav: {
+        feed: 'Community Feed',
+        culturalMap: 'Cultural Map',
+        announcements: 'Council Bulletins',
+        groups: 'Groups & Unions',
+        events: 'Events & Durbars',
+        discover: 'Find Members & Clans',
+        messages: 'Direct Messages',
+        notifications: 'Notifications',
+        profile: 'My Clan Profile',
+        saved: 'Saved Bookmarks',
+        settings: 'Settings & Privacy'
+      },
+      feed: {
+        composerPlaceholder: "What's happening in Tsiame, or with you today?",
+        shareUpdate: 'Share an update, cultural remembrance, or community photo...',
+        publishPost: 'Publish Post',
+        posting: 'Publishing...',
+        addPhoto: 'Photo / Video',
+        feelingActivity: 'Feeling / Activity',
+        tagClan: 'Tag Clan / Location',
+        voiceDictation: 'Voice Dictation (Èʋegbe / English)',
+        listening: 'Listening...',
+        speakNow: 'Speak now in Èʋegbe or English...',
+        dictatingIn: 'Dictating in',
+        stopListening: 'Done / Stop Dictation',
+        micActive: 'Listening to your voice...',
+        speechNotSupported: 'Speech recognition is not supported in this browser. Please use Chrome, Edge, or Safari.',
+        micPermissionError: 'Microphone access was denied. Please allow microphone permissions in your browser.',
+        visibility: 'Visibility',
+        public: 'Public',
+        community: 'Tsiame Community',
+        onlyMe: 'Only Me',
+        allPosts: 'All Community Posts',
+        councilNotices: 'Council Notices',
+        photosVideos: 'Photos & Videos',
+        noPosts: 'No posts in this stream yet',
+        noPostsSub: 'Share an update, cultural remembrance, or community photo above!',
+        pinnedByCouncil: 'Traditional Council Decree • Pinned',
+        writeAComment: 'Write a warm reply or reflection...',
+        nestedReplyPlaceholder: 'Reply to this comment...',
+        viewReplies: 'View replies',
+        hideReplies: 'Hide replies'
+      },
+      reactions: {
+        clap: 'Durbar Cheer (Akpe)',
+        heart: 'Unity (Ɖekawɔwɔ)',
+        ayekoo: 'Ayekoo (Royal Honor)',
+        blessing: 'Yayra (Blessing & Peace)',
+        celebrate: 'Agbadza (Festival & Dance)',
+        wisdom: 'Tsiami Wisdom',
+        support: 'Clan Support',
+        like: 'Approval (Enyo)',
+        love: 'Love (Lɔlɔ̃)',
+        haha: 'Joy (Dzidzɔ)',
+        sad: 'Sympathy (Nublanui)',
+        angry: 'Dissent (Dɔmedzoedzoe)',
+        viewReactions: 'View all cultural reactions',
+        all: 'All',
+        communityReactions: 'Community Cultural Reactions'
+      },
+      settings: {
+        title: 'Settings & Preferences',
+        languageTitle: 'Language / Gbegbɔgblɔ',
+        languageDesc: 'Choose your preferred dialect interface (English / Èʋegbe)',
+        appearanceTitle: 'Appearance & Theme',
+        appearanceDesc: 'Currently using',
+        switchTo: 'Switch to',
+        notificationsTitle: 'Notification Preferences',
+        councilAlerts: 'Traditional Council Urgent Bulletins',
+        messageAlerts: 'Direct Messages & Mentions',
+        privacyTitle: 'Default Post Visibility',
+        savePreferences: 'Save Preferences'
+      },
+      announcements: {
+        title: 'Traditional Council & Development Bulletins',
+        subtitle: 'Official proclamations, town hall communiques, and festival planning announcements from the elders and development committee.',
+        urgentBadge: 'Urgent Decree',
+        standardBadge: 'Community Notice',
+        newAnnouncement: 'Broadcast New Decree'
+      },
+      groups: {
+        title: 'Community Groups & Diaspora Associations',
+        subtitle: 'Connect with specialized unions, agribusiness co-ops, youth networks, and diaspora chapters of Tsiame.',
+        createGroup: 'Create New Association',
+        membersCount: 'Members',
+        about: 'About Group'
+      },
+      events: {
+        title: 'Events, Festivals & Durbars',
+        subtitle: 'Stay updated on Hogbetsotso commemorations, town cleanup exercises, burial announcements, and annual general assemblies.',
+        createEvent: 'Schedule Community Event',
+        hostedBy: 'Hosted by'
+      },
+      messages: {
+        title: 'Direct Messages',
+        selectConvo: 'Select a conversation or start a new chat with a kinsman.',
+        typeMessage: 'Type a message in Èʋegbe or English...',
+        noConversations: 'No conversations yet',
+        sendPhoto: 'Attach Image'
+      },
+      profile: {
+        clanDivision: 'Clan & Division',
+        communityRole: 'Community Role',
+        hometownLocation: 'Hometown Division',
+        currentResidence: 'Current Residence',
+        occupation: 'Profession / Craft',
+        joinedOn: 'Joined Tsiame Network',
+        editProfile: 'Edit Profile',
+        postsTab: 'Posts',
+        aboutTab: 'Lineage & Bio',
+        mediaTab: 'Media Gallery',
+        savedTab: 'Saved'
+      }
+    }
+  },
+  ee: {
+    translation: {
+      common: {
+        appName: 'Tsiame.net',
+        tagline: 'Tsiame Dukɔ Ƒe Habɔbɔ Kadodo',
+        welcome: 'Woezɔ Na Mi',
+        welcomeSubtitle: 'Tsiame viwo kple xɔlɔ̃wo katã ƒe hadzidzidzi kple kadodo gã le dukɔ blibo la me.',
+        akpeGreeting: 'Akpe Na Mi • Woezɔ',
+        save: 'Dzra Ðo',
+        saving: 'Ele Dzadzram Ðo...',
+        saved: 'Wodzrae ɖo nyuie!',
+        cancel: 'Tso Eme',
+        close: 'Tu',
+        delete: 'Tutu',
+        edit: 'Trɔ Asi Le Eŋu',
+        search: 'Di nane le afisia...',
+        loading: 'Ele Dzadzram...',
+        all: 'Katã',
+        online: 'Ele Dzi',
+        offline: 'Menɔ Dzi O',
+        post: 'Ɖoe Ða',
+        send: 'Ɖoe',
+        share: 'Mãe',
+        reply: 'Ɖo Eŋu',
+        comment: 'Nuŋɔŋlɔ / Susu',
+        comments: 'Nuŋɔŋlɔwo',
+        reactions: 'Dzidzɔɖeɖefiawo',
+        seeMore: 'Kpɔ bubuwo',
+        seeLess: 'Miagbɔ va megbe',
+        create: 'Wɔ Yeye',
+        explore: 'Kpɔ Afisiawo',
+        join: 'Ge Ðe Eme',
+        leave: 'Do Le Eme',
+        joined: 'Èle Eme Xoxo',
+        rsvp: 'De Dzesie',
+        going: 'Mayi',
+        interested: 'Edzro M',
+        notGoing: 'Nyemeyi O',
+        location: 'Teƒe',
+        date: 'Ŋkeke',
+        time: 'Gaƒoƒo',
+        members: 'hameviwo',
+        attendees: 'amenyilawo',
+        report: 'Tsɔ Nya Yi Dumegãwo Gbɔ',
+        admin: 'Dɔdzikpɔlawo Ƒe Kpɔkplɔ',
+        settings: 'Ðoɖowo kple NyaƔlawo',
+        logout: 'Do Go',
+        login: 'Ge Ðe Eme',
+        register: 'Wɔ Ŋkɔ Yeye',
+        theme: 'Nɔnɔme / Keke kple Viviti',
+        light: 'Kekeli',
+        dark: 'Viviti',
+        language: 'Gbegbɔgblɔ',
+        languageEwe: 'Èʋegbe',
+        languageEnglish: 'Yevugbe (English)'
+      },
+      nav: {
+        feed: 'Hame Dukɔ Ƒuƒoƒo',
+        culturalMap: 'Anyigbatata Kɔkɔe',
+        announcements: 'Tɔgbiwo Ƒe Gbeƒãɖeɖewo',
+        groups: 'Habɔbɔwo kple Ƒuƒoƒowo',
+        events: 'Tegblɔɖuɖu kple Kpekpewo',
+        discover: 'Mía Nɔviwo kple Ƒomewo Diɖi',
+        messages: 'Gbedeasi Tɔxɛwo',
+        notifications: 'Nyadɔdɔwo kple Gbeƒãxɔxɔ',
+        profile: 'Nye Ƒome kple Ŋkɔ',
+        saved: 'Nu Siwo Medzra Ðo',
+        settings: 'Ðoɖowo kple NyaƔlawo'
+      },
+      feed: {
+        composerPlaceholder: 'Nukae le dzɔdzɔm le Tsiame alo le susum na wò egbe?',
+        shareUpdate: 'Gblɔ nya yeye aɖe, de ŋugble le tɔgbuiwo ƒe kɔnuwo ŋu, alo da nɔnɔmetata ɖe afisia...',
+        publishPost: 'Ɖoe Ða Na Dukɔ La',
+        posting: 'Ele Yiyim...',
+        addPhoto: 'Nɔnɔmetata / Video',
+        feelingActivity: 'Seselelame / Nuwɔna',
+        tagClan: 'Ƒome / Teƒe Dzesideɖe',
+        voiceDictation: 'Gbegbɔgblɔ Nuŋɔŋlɔ (Èʋegbe / Yevugbe)',
+        listening: 'Ele to ɖom...',
+        speakNow: 'Ƒo nu le Èʋegbe alo Yevugbe me fifia...',
+        dictatingIn: 'Gbe si me nèkplɔe do:',
+        stopListening: 'Wɔ Vɔ / Tɔ Te Gbedzidzi',
+        micActive: 'Ele wò gbe sem le afisia...',
+        speechNotSupported: 'Mɔ̃ sia mekpɔ gbedzidzi ƒe ŋutete o. Zã Chrome, Edge, alo Safari.',
+        micPermissionError: 'Mɔ̃ɖaŋu la meɖe mɔ na gbedzidzi o. Na mɔɖeɖe le wò browser me.',
+        visibility: 'Amekpɔkpɔ',
+        public: 'Dukɔ Kpata',
+        community: 'Tsiame Dukɔ Ɖeɖeko',
+        onlyMe: 'Nye Ðeka Pɛ',
+        allPosts: 'Dukɔ La Ƒe Nyawo Katã',
+        councilNotices: 'Tɔgbiwo Ƒe Gbeƒãɖeɖewo',
+        photosVideos: 'Nɔnɔmetatawo kple Video-wo',
+        noPosts: 'Naneke mele afisia haɖe o',
+        noPostsSub: 'Gblɔ nane alo da fotowo ɖe afisia ne nɔviwo nakpɔe!',
+        pinnedByCouncil: 'Tɔgbiwo kple Dumegãwo Ƒe Nya Gã • Etsɔ Eme',
+        writeAComment: 'Ɖo eŋu kple lɔlɔ̃ alo gblɔ wò susu...',
+        nestedReplyPlaceholder: 'Ɖo nya sia ŋuti...',
+        viewReplies: 'Kpɔ ŋuɖoɖowo',
+        hideReplies: 'Ɣla ŋuɖoɖowo'
+      },
+      reactions: {
+        clap: 'Kpekpe / Akpe (Durbar Cheer)',
+        heart: 'Ɖekawɔwɔ (Unity)',
+        ayekoo: 'Ayekoo (Kafukafu)',
+        blessing: 'Yayra (Blessing & Peace)',
+        celebrate: 'Agbadza / Dzidzɔ (Festival)',
+        wisdom: 'Nunya / Aɖanu (Wisdom)',
+        support: 'Kpekpeɖeŋu (Clan Support)',
+        like: 'Enyo (Approval)',
+        love: 'Lɔlɔ̃ Gã (Love)',
+        haha: 'Dzidzɔ (Joy)',
+        sad: 'Nublanui (Sympathy)',
+        angry: 'Dɔmedzoedzoe (Dissent)',
+        viewReactions: 'Kpɔ amesiwo katã da akpe',
+        all: 'Katã',
+        communityReactions: 'Dukɔ La Ƒe Akpe kple Kafukafu'
+      },
+      settings: {
+        title: 'Ðoɖowo kple NyaƔlawo',
+        languageTitle: 'Gbegbɔgblɔ / Language',
+        languageDesc: 'Tia gbegbɔgblɔ si dzi nèdi be kɔmpiuta la nanɔ (Èʋegbe / English)',
+        appearanceTitle: 'Kekeli kple Viviti Ƒe Nɔnɔme',
+        appearanceDesc: 'Ele zazãm:',
+        switchTo: 'Trɔe va',
+        notificationsTitle: 'Nyadɔdɔwo Ƒe Ðoɖo',
+        councilAlerts: 'Tɔgbiwo Ƒe Gbeƒãɖeɖe Kaba-Kabawo',
+        messageAlerts: 'Gbedeasi Tɔxɛwo kple Ŋkɔyɔyɔwo',
+        privacyTitle: 'Nuŋɔŋlɔ Ƒe NyaƔla Ƒe Ðoɖo',
+        savePreferences: 'Dzra Ðoɖowo Ðo'
+      },
+      announcements: {
+        title: 'Tɔgbiwo kple Ŋgɔyidɔwɔlawo Ƒe Gbeƒãɖeɖewo',
+        subtitle: 'Dukɔ ƒe sewo, kpekpewo, kple azãɖuɖu ƒe ɖoɖowo tso dumegãwo kple tɔgbiwo gbɔ.',
+        urgentBadge: 'Gbeƒãɖeɖe Kaba',
+        standardBadge: 'Dukɔ Ƒe Nya',
+        newAnnouncement: 'Ɖe Gbeƒã Yeye'
+      },
+      groups: {
+        title: 'Tsiame Habɔbɔwo kple Ƒuƒoƒowo',
+        subtitle: 'Do ka kple agbledelawo ƒe habɔbɔ, sɔhɛwo, kple Tsiame vi siwo le duta.',
+        createGroup: 'Wɔ Habɔbɔ Yeye',
+        membersCount: 'Hameviwo',
+        about: 'Habɔbɔ La Ƒe Nya'
+      },
+      events: {
+        title: 'Tegblɔɖuɖu, Hogbetsotso kple Kpekpewo',
+        subtitle: 'Nya siwo ku ɖe Hogbetsotso azãɖuɖu, du me kɔkɔ, kple kpekpe gãwo ŋu.',
+        createEvent: 'Wɔ Kpekpe / Azã Yeye',
+        hostedBy: 'Amegã si wɔe:'
+      },
+      messages: {
+        title: 'Gbedeasi Tɔxɛwo',
+        selectConvo: 'Tia nɔvi aɖe ne nàɖo dze kplii le dɔmedzɔdzɔ me.',
+        typeMessage: 'Ŋlɔ nya ɖe Èʋegbe alo Yevugbe me...',
+        noConversations: 'Dzeɖoɖo aɖeke mele afisia haɖe o',
+        sendPhoto: 'Tsɔ Nɔnɔmetata Kpe Ðe Eŋu'
+      },
+      profile: {
+        clanDivision: 'Ƒome kple Duƒoƒo',
+        communityRole: 'Dɔ si wòwɔna le Du la me',
+        hometownLocation: 'Fiefe le Tsiame',
+        currentResidence: 'Afisi nènɔ fifia',
+        occupation: 'Dɔwɔwɔ / Aɖaŋu',
+        joinedOn: 'Ɣeyiɣi si wòge ɖe Tsiame Network me',
+        editProfile: 'Trɔ Nyawo le Akɔnta Ŋu',
+        postsTab: 'Nuŋɔŋlɔwo',
+        aboutTab: 'Dzɔtsoƒe kple Ƒomenyawo',
+        mediaTab: 'Nɔnɔmetatawo',
+        savedTab: 'Nu Siwo Medzra Ðo'
+      }
+    }
+  }
+};
+
+const savedLanguage = typeof window !== 'undefined' ? localStorage.getItem('tsiame_language') || 'en' : 'en';
+
+i18n
+  .use(initReactI18next)
+  .init({
+    resources,
+    lng: savedLanguage,
+    fallbackLng: 'en',
+    interpolation: {
+      escapeValue: false
+    }
+  });
+
+export const changeAppLanguage = (lng: 'en' | 'ee') => {
+  i18n.changeLanguage(lng);
+  if (typeof window !== 'undefined') {
+    localStorage.setItem('tsiame_language', lng);
+  }
+};
+
+export default i18n;

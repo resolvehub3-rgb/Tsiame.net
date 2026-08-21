@@ -1,0 +1,6 @@
+{
+  "name": "Tsiame Community Network",
+  "description": "Real-time community social network for the Tsiame Community featuring live feeds, posts, media uploads, reactions, comments, instant messaging, community groups, events, announcements, and moderation.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Home Page / Community Feed -->
+  <url>
+    <loc>https://tsiame.net/</loc>
+    <lastmod>2026-08-20</lastmod>
+    <changefreq>always</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsiame.net/?lang=en" />
+    <xhtml:link rel="alternate" hreflang="ee" href="https://tsiame.net/?lang=ee" />
+  </url>
+  <!-- Traditional Council Bulletins -->
+  <url>
+    <loc>https://tsiame.net/?tab=announcements</loc>
+    <lastmod>2026-08-20</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- Events & Durbars -->
+  <url>
+    <loc>https://tsiame.net/?tab=events</loc>
+    <lastmod>2026-08-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <!-- Clans, Groups & Associations -->
+  <url>
+    <loc>https://tsiame.net/?tab=groups</loc>
+    <lastmod>2026-08-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <!-- Member & Clan Directory -->
+  <url>
+    <loc>https://tsiame.net/?tab=discover</loc>
+    <lastmod>2026-08-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
